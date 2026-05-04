@@ -1,0 +1,87 @@
+/* NAVBAR BASE */
+.navbar {
+  position: fixed;
+  top: 20px;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* CONTAINER */
+.nav-container {
+  width: 85%;
+  margin: auto;
+  padding: 14px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+
+  border-radius: 50px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* LOGO */
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/* MENU */
+.nav-menu {
+  display: flex;
+  gap: 40px;
+}
+
+/* LINKS */
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: #cbd5e1;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* UNDERLINE HOVER EFFECT */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 1px;
+  left: 0;
+  bottom: -5px;
+  background: white;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+/* ACTIVE LINK */
+.nav-link.active {
+  color: #ffffff;
+}
+
+/* BUTTON */
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: white;
+  color: black;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #e2e8f0;
+}
